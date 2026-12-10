@@ -6,7 +6,7 @@
 }
 %buildsystem_rustcrates_conf() %nil
 %buildsystem_rustcrates_build() %{expand:\
-  %{rustcrates_dynspec_helper} "%{_sourcedir}" \
+  %{rustcrates_dynspec_helper} "%{_sourcedir}" "%{name}" \
 }
 %buildsystem_rustcrates_install() %{expand:\
   %{rust_install_crate} \
